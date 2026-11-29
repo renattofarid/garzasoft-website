@@ -84,7 +84,7 @@ const ALL_PRODUCTS: Product[] = [
       "Software para automatizar estrategias de fidelización de clientes",
     caption:
       "Una cuenta, todos tus sellos. Tus clientes ingresan con su DNI a sus cartillas de fidelización y tu negocio automatiza sus estrategias de recompra.",
-    image: "/productos/vuelvo.svg",
+    image: "/productos/vuelvomas.png",
     href: "https://www.vuelvomas.com/",
     highlightColor: "#f97316",
     badgeColor: "#f97316",
@@ -97,7 +97,7 @@ const ALL_PRODUCTS: Product[] = [
     caption:
       "Lleva el historial de salud de tu mascota en un solo lugar: vacunas, consultas y recordatorios.",
     // PROVISIONAL: falta logo (Alex y Alvaro), URL, captura y color definitivos.
-    image: "/productos/vuelvo.svg",
+    image: "/productos/vuelvomas.png",
     href: "#",
     highlightColor: "#14b8a6",
     badgeColor: "#14b8a6",
@@ -123,7 +123,7 @@ const ALL_PRODUCTS: Product[] = [
     caption:
       "Plataforma de software contable para llevar tus registros y libros electrónicos en un solo lugar.",
     // PROVISIONAL: falta URL (web de Esgardo), captura y color definitivos.
-    image: "/productos/vuelvo.svg",
+    image: "/productos/vuelvomas.png",
     href: "#",
     highlightColor: "#2563eb",
     badgeColor: "#2563eb",

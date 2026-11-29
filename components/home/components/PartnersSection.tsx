@@ -1,7 +1,7 @@
 "use client";
 
 import gsap from "gsap";
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { ClientResource } from "../lib/clients.interface";
 import Image from "next/image";
 
@@ -12,6 +12,18 @@ interface Props {
 export default function PartnersSection({ clients }: Props) {
   const marqueeRef = useRef<HTMLDivElement>(null);
   const marqueeTween = useRef<gsap.core.Tween | undefined>(undefined);
+
+  // Orden fijo en el primer render (SSR e hidratación coinciden);
+  // se baraja solo en el cliente después de montar.
+  const [firstHalf, setFirstHalf] = useState(clients);
+  const [secondHalf, setSecondHalf] = useState(clients);
+
+  useEffect(() => {
+    const shuffle = (arr: ClientResource[]) =>
+      [...arr].sort(() => Math.random() - 0.5);
+    setFirstHalf(shuffle(clients));
+    setSecondHalf(shuffle(clients));
+  }, [clients]);
 
   useEffect(() => {
     const el = marqueeRef.current;
@@ -38,10 +50,9 @@ export default function PartnersSection({ clients }: Props) {
   const handleMouseLeave = () => marqueeTween.current?.resume();
 
   const renderItems = (arr: ClientResource[]) => {
-    const shuffled = [...arr].sort(() => Math.random() - 0.5);
     return (
       <>
-        {shuffled.map((client, i) => (
+        {arr.map((client, i) => (
           <div
             className="relative flex-shrink-0 size-44 max-h-24"
             key={client.id || i}
@@ -74,8 +85,8 @@ export default function PartnersSection({ clients }: Props) {
           onMouseLeave={handleMouseLeave}
         >
           <div ref={marqueeRef} className="flex flex-nowrap gap-16 px-2">
-            {renderItems(clients)}
-            {renderItems(clients)}
+            {renderItems(firstHalf)}
+            {renderItems(secondHalf)}
           </div>
         </div>
       </div>

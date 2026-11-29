@@ -11,7 +11,7 @@ Archivos: `app/productos/page.tsx` y `app/servicios/page.tsx`.
 - [x] Comprobante-e: agregado "SUNAT"
 - [x] Gestiobras: "Software para gestión de proyectos en empresas constructoras"
 - [x] MR.SOFT Tree: "Plataforma empresarial de presentación de empresas"
-- [x] Vuelvo+ agregado (naranja `#f97316`, https://www.vuelvomas.com/, captura provisional `public/productos/vuelvo.svg`)
+- [x] Vuelvo+ agregado (naranja `#f97316`, https://www.vuelvomas.com/, captura provisional `public/productos/vuelvomas.png`)
 - [x] Orden de la lista igual al pedido
 - [x] Pelukeros y Gestiobras ocultos con `hidden: true`, en `/productos` y en `/servicios`
 - [x] Historial Peludo y NextCont agregados con datos provisionales y ocultos (`hidden: true`)
