@@ -11,7 +11,7 @@ interface Props {
 
 export default function PartnersSection({ clients }: Props) {
   const marqueeRef = useRef<HTMLDivElement>(null);
-  const marqueeTween = useRef<gsap.core.Tween>();
+  const marqueeTween = useRef<gsap.core.Tween | undefined>(undefined);
 
   useEffect(() => {
     const el = marqueeRef.current;
