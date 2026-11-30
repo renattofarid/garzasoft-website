@@ -25,9 +25,10 @@ type Product = {
   href: string;
   highlightColor: string;
   badgeColor: string;
+  hidden?: boolean;
 };
 
-const PRODUCTS: Product[] = [
+const ALL_PRODUCTS: Product[] = [
   {
     id: "gesrest",
     name: "GESREST",
@@ -44,7 +45,7 @@ const PRODUCTS: Product[] = [
     id: "360sys",
     name: "360Sys",
     quantity: 60,
-    description: "Sistema de gestión empresarial",
+    description: "Software de gestión empresarial",
     caption:
       "La plataforma que facilita la atención en tu Punto de Venta. Ideal para mini mercado, ferretería, farmacia, panadería, heladería y similares",
     image: "/productos/360sys.png",
@@ -68,7 +69,7 @@ const PRODUCTS: Product[] = [
     id: "pulsoplus",
     name: "Pulso Plus",
     quantity: 20,
-    description: "Sistema de gestión de salud",
+    description: "Software de gestión de salud",
     caption:
       "Pulso+ es una plataforma tecnológica integral desarrollada para mejorar la calidad de vida de millones de personas y familias a través de la gestión de datos y la automatización de procesos en empresas dedicadas al servicio de salud.",
     image: "/productos/pulsoplus.png",
@@ -77,10 +78,22 @@ const PRODUCTS: Product[] = [
     badgeColor: "#112464",
   },
   {
+    id: "vuelvo",
+    name: "Vuelvo+",
+    description:
+      "Software para automatizar estrategias de fidelización de clientes",
+    caption:
+      "Una cuenta, todos tus sellos. Tus clientes ingresan con su DNI a sus cartillas de fidelización y tu negocio automatiza sus estrategias de recompra.",
+    image: "/productos/vuelvomas.png",
+    href: "https://sistema.vuelvomas.com/",
+    highlightColor: "#f97316",
+    badgeColor: "#f97316",
+  },
+  {
     id: "comprobantee",
     name: "Comprobante-e",
     quantity: 500,
-    description: "Generador de comprobantes electrónicos",
+    description: "Generador de comprobantes electrónicos SUNAT",
     caption:
       "Emite tus facturas y boletas electrónicas con seguridad, sin contratiempos y desde cualquier lugar.",
     image: "/productos/comprobantee.png",
@@ -89,20 +102,35 @@ const PRODUCTS: Product[] = [
     badgeColor: "#cd3b27",
   },
   {
+    id: "nextcont",
+    name: "NextCont",
+    description:
+      "Plataforma de software contable: Registro de Compras, Registro de Ventas, Libro Diario, Libro Caja Bancos, Libro Mayor",
+    caption:
+      "Plataforma de software contable para llevar tus registros y libros electrónicos en un solo lugar.",
+    // PROVISIONAL: falta URL (web de Esgardo), captura y color definitivos.
+    image: "/productos/vuelvomas.png",
+    href: "#",
+    highlightColor: "#2563eb",
+    badgeColor: "#2563eb",
+    hidden: true,
+  },
+  {
     id: "gestiobras",
     name: "Gestiobras",
-    description: "Software para gestión de constructoras",
+    description: "Software para gestión de proyectos en empresas constructoras",
     caption:
       "Centraliza la gestión de tus proyectos de construcción: obras, personal, materiales, presupuestos y documentación en una sola plataforma.",
     image: "/productos/gestiobras.png",
     href: "https://www.gestiobras.com/",
+    hidden: true,
     highlightColor: "#e8620f",
     badgeColor: "#e8620f",
   },
   {
     id: "mrsofttree",
     name: "MR.SOFT Tree",
-    description: "Plataforma empresarial de enlaces",
+    description: "Plataforma empresarial de presentación de empresas",
     caption:
       "Reúne en un solo enlace los catálogos, videos y códigos QR de tu empresa, con tu marca y gestionados desde un solo panel.",
     image: "/productos/mrsofttree.png",
@@ -118,10 +146,26 @@ const PRODUCTS: Product[] = [
       "Citas, equipo, inventario y boletas electrónicas en una sola plataforma hecha para el negocio peruano.",
     image: "/productos/pelukeros.png",
     href: "https://www.pelukeros.net/",
+    hidden: true,
     highlightColor: "#b8892f",
     badgeColor: "#b8892f",
   },
+  {
+    id: "historialpeludo",
+    name: "Historial Peludo",
+    description:
+      "Aplicación móvil para llevar el seguimiento de la salud de nuestra mascota",
+    caption:
+      "Lleva el historial de salud de tu mascota en un solo lugar: vacunas, consultas y recordatorios.",
+    // PROVISIONAL: falta logo (Alex y Alvaro), URL y color definitivos.
+    image: "/productos/historialpeludo.png",
+    href: "#",
+    highlightColor: "#0F56D4",
+    badgeColor: "#0F56D4",
+  },
 ];
+
+const PRODUCTS = ALL_PRODUCTS.filter((p) => !p.hidden);
 
 export default function Page() {
   const sectionsRef = useRef<(HTMLElement | null)[]>([]);
@@ -227,22 +271,15 @@ export default function Page() {
                 <div className="relative mx-auto w-80">
                   <Iphone15Pro className="size-full" src={product.image} />
                   <div
-                    className="absolute -bottom-4 -right-4 bg-white rounded-lg shadow-lg p-4 border-2"
-                    style={{ borderColor: product.badgeColor }}
+                    className="absolute -bottom-5 -right-4 rounded-2xl px-5 py-3.5 text-center text-white ring-1 ring-black/10 shadow-[0_1px_2px_rgba(0,0,0,0.08),0_8px_16px_-4px_rgba(0,0,0,0.15),0_20px_32px_-8px_rgba(0,0,0,0.15)]"
+                    style={{ backgroundColor: product.badgeColor }}
                   >
-                    <div className="text-sm text-center">
-                      <div className="text-gray-600">
-                        {product.quantity
-                          ? `Más de ${product.quantity} usuarios confían en`
-                          : "Conoce"}
-                      </div>
-                      <div
-                        className="font-bold"
-                        style={{ color: product.badgeColor }}
-                      >
-                        {product.name}
-                      </div>
+                    <div className="text-xs font-medium text-white/80 text-balance tabular-nums">
+                      {product.quantity
+                        ? `Más de ${product.quantity} usuarios confían en`
+                        : "Conoce"}
                     </div>
+                    <div className="text-base font-bold tracking-tight">{product.name}</div>
                   </div>
                 </div>
               </div>

@@ -2,7 +2,7 @@
 
 import Footer from "@/components/footer";
 import Header from "@/components/header";
-import React, { useEffect, useRef } from "react";
+import { useEffect, useRef } from "react";
 import ClientsPage from "./components/clients";
 import HeroSection from "@/components/HeroSection";
 import { CloudCog, Database, Rocket, TrendingUp } from "lucide-react";
