@@ -90,20 +90,6 @@ const ALL_PRODUCTS: Product[] = [
     badgeColor: "#f97316",
   },
   {
-    id: "historialpeludo",
-    name: "Historial Peludo",
-    description:
-      "Aplicación móvil para llevar el seguimiento de la salud de nuestra mascota",
-    caption:
-      "Lleva el historial de salud de tu mascota en un solo lugar: vacunas, consultas y recordatorios.",
-    // PROVISIONAL: falta logo (Alex y Alvaro), URL, captura y color definitivos.
-    image: "/productos/vuelvomas.png",
-    href: "#",
-    highlightColor: "#14b8a6",
-    badgeColor: "#14b8a6",
-    hidden: true,
-  },
-  {
     id: "comprobantee",
     name: "Comprobante-e",
     quantity: 500,
@@ -163,6 +149,19 @@ const ALL_PRODUCTS: Product[] = [
     hidden: true,
     highlightColor: "#b8892f",
     badgeColor: "#b8892f",
+  },
+  {
+    id: "historialpeludo",
+    name: "Historial Peludo",
+    description:
+      "Aplicación móvil para llevar el seguimiento de la salud de nuestra mascota",
+    caption:
+      "Lleva el historial de salud de tu mascota en un solo lugar: vacunas, consultas y recordatorios.",
+    // PROVISIONAL: falta logo (Alex y Alvaro), URL y color definitivos.
+    image: "/productos/historialpeludo.png",
+    href: "#",
+    highlightColor: "#0F56D4",
+    badgeColor: "#0F56D4",
   },
 ];
 
@@ -272,22 +271,15 @@ export default function Page() {
                 <div className="relative mx-auto w-80">
                   <Iphone15Pro className="size-full" src={product.image} />
                   <div
-                    className="absolute -bottom-4 -right-4 bg-white rounded-lg shadow-lg p-4 border-2"
-                    style={{ borderColor: product.badgeColor }}
+                    className="absolute -bottom-5 -right-4 rounded-2xl px-5 py-3.5 text-center text-white ring-1 ring-black/10 shadow-[0_1px_2px_rgba(0,0,0,0.08),0_8px_16px_-4px_rgba(0,0,0,0.15),0_20px_32px_-8px_rgba(0,0,0,0.15)]"
+                    style={{ backgroundColor: product.badgeColor }}
                   >
-                    <div className="text-sm text-center">
-                      <div className="text-gray-600">
-                        {product.quantity
-                          ? `Más de ${product.quantity} usuarios confían en`
-                          : "Conoce"}
-                      </div>
-                      <div
-                        className="font-bold"
-                        style={{ color: product.badgeColor }}
-                      >
-                        {product.name}
-                      </div>
+                    <div className="text-xs font-medium text-white/80 text-balance tabular-nums">
+                      {product.quantity
+                        ? `Más de ${product.quantity} usuarios confían en`
+                        : "Conoce"}
                     </div>
+                    <div className="text-base font-bold tracking-tight">{product.name}</div>
                   </div>
                 </div>
               </div>
