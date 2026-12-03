@@ -156,10 +156,9 @@ const ALL_PRODUCTS: Product[] = [
     description:
       "Aplicación móvil para llevar el seguimiento de la salud de nuestra mascota",
     caption:
-      "Lleva el historial de salud de tu mascota en un solo lugar: vacunas, consultas y recordatorios.",
-    // PROVISIONAL: falta logo (Alex y Alvaro), URL y color definitivos.
+      "Una sola app para dueños y clínicas veterinarias: vacunas, desparasitación, consultas y tratamientos de cada mascota, siempre a mano desde el celular.",
     image: "/productos/historialpeludo.png",
-    href: "#",
+    href: "https://www.historialpeludo.com/",
     highlightColor: "#0F56D4",
     badgeColor: "#0F56D4",
   },

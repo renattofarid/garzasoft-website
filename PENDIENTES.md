@@ -1,6 +1,6 @@
 # Sección PRODUCTOS: pendientes y resueltos
 
-Última actualización: 2026-11-26
+Última actualización: 2026-12-03
 
 ## Resueltos (en el código de garzasoft)
 
@@ -23,18 +23,21 @@ Archivos: `app/productos/page.tsx` y `app/servicios/page.tsx`.
 ### Código
 - [ ] Revisar en el navegador `/productos` y `/servicios`
 - [ ] Reemplazar la captura provisional de Vuelvo+ por la real
-- [ ] Historial Peludo: poner URL, logo, captura y color reales; quitar `hidden`
+- [x] Historial Peludo: URL (https://www.historialpeludo.com/), captura y color puestos; visible en `/productos`
+- [ ] Historial Peludo: agregarlo a `/servicios` (falta el archivo del logo)
 - [ ] NextCont: poner URL, captura y color reales; quitar `hidden`
 - [ ] Pelukeros y Gestiobras: quitar `hidden` cuando sus webs estén terminadas (en los dos archivos)
-- [ ] Confirmar el texto de `caption` de Vuelvo+, Historial Peludo y NextCont (redactados por mí)
+- [ ] Confirmar el texto de `caption` de Vuelvo+ y NextCont (redactados por mí)
 
 ### mrsoftperu.com
-- [ ] Copiar el modelo de `/productos` de garzasoft (el repo no está en esta carpeta)
-- [ ] Aplicar la misma lista, los mismos textos y las mismas ocultaciones
+- [x] Modelo de `/productos` de garzasoft copiado en `C:\laragon\www\mr-soft` (`src/app/productos/page.tsx`)
+- [x] Misma lista, textos y ocultaciones; Historial Peludo con su URL
+- [ ] Confirmar el enlace de Pulso Plus: mrsoftperu usa https://www.pulsoplus.net/ y garzasoft https://pulso-web-ten.vercel.app/
+- [ ] Revisar en el navegador y publicar
 
 ### Webs de cada plataforma (coordinación)
-- [ ] Historial Peludo: definir el logo con Alex y Alvaro
-- [ ] Historial Peludo: web descriptiva con el mismo esquema que la de Vuelvo+
+- [ ] Historial Peludo: confirmar con Alex y Alvaro que el logo de la web es el definitivo
+- [x] Historial Peludo: web descriptiva publicada en https://www.historialpeludo.com/
 - [ ] NextCont: publicar la web con Esgardo y Alex (Esgardo ya la desarrolló)
 - [ ] Vuelvo+: publicar la web descriptiva con José Luis y Alex (ya está desarrollada). El enlace actual lleva al login de clientes.
 - [ ] Pelukeros: completar los textos de la web
