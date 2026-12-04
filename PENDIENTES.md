@@ -1,6 +1,6 @@
 # Sección PRODUCTOS: pendientes y resueltos
 
-Última actualización: 2026-12-03
+Última actualización: 2026-12-04
 
 ## Resueltos (en el código de garzasoft)
 
@@ -25,9 +25,10 @@ Archivos: `app/productos/page.tsx` y `app/servicios/page.tsx`.
 - [ ] Reemplazar la captura provisional de Vuelvo+ por la real
 - [x] Historial Peludo: URL (https://www.historialpeludo.com/), captura y color puestos; visible en `/productos`
 - [ ] Historial Peludo: agregarlo a `/servicios` (falta el archivo del logo)
-- [ ] NextCont: poner URL, captura y color reales; quitar `hidden`
+- [x] NextCont: URL (https://www.nextcont.com.pe/), captura y color puestos; visible en `/productos` de ambas webs
+- [ ] NextCont: agregarlo a `/servicios` (falta el archivo del logo)
 - [ ] Pelukeros y Gestiobras: quitar `hidden` cuando sus webs estén terminadas (en los dos archivos)
-- [ ] Confirmar el texto de `caption` de Vuelvo+ y NextCont (redactados por mí)
+- [ ] Confirmar el texto de `caption` de Vuelvo+ (redactado por mí)
 
 ### mrsoftperu.com
 - [x] Modelo de `/productos` de garzasoft copiado en `C:\laragon\www\mr-soft` (`src/app/productos/page.tsx`)
@@ -38,7 +39,7 @@ Archivos: `app/productos/page.tsx` y `app/servicios/page.tsx`.
 ### Webs de cada plataforma (coordinación)
 - [ ] Historial Peludo: confirmar con Alex y Alvaro que el logo de la web es el definitivo
 - [x] Historial Peludo: web descriptiva publicada en https://www.historialpeludo.com/
-- [ ] NextCont: publicar la web con Esgardo y Alex (Esgardo ya la desarrolló)
+- [x] NextCont: web publicada en https://www.nextcont.com.pe/
 - [ ] Vuelvo+: publicar la web descriptiva con José Luis y Alex (ya está desarrollada). El enlace actual lleva al login de clientes.
 - [ ] Pelukeros: completar los textos de la web
 - [ ] Gestiobras: completar los textos de la web

@@ -107,13 +107,11 @@ const ALL_PRODUCTS: Product[] = [
     description:
       "Plataforma de software contable: Registro de Compras, Registro de Ventas, Libro Diario, Libro Caja Bancos, Libro Mayor",
     caption:
-      "Plataforma de software contable para llevar tus registros y libros electrónicos en un solo lugar.",
-    // PROVISIONAL: falta URL (web de Esgardo), captura y color definitivos.
-    image: "/productos/vuelvomas.png",
-    href: "#",
-    highlightColor: "#2563eb",
-    badgeColor: "#2563eb",
-    hidden: true,
+      "Registra ventas, compras y gastos. NextCont genera tus asientos y conecta cada operación con tus libros y reportes.",
+    image: "/productos/nextcont.png",
+    href: "https://www.nextcont.com.pe/",
+    highlightColor: "#1d2b22",
+    badgeColor: "#1d2b22",
   },
   {
     id: "gestiobras",
